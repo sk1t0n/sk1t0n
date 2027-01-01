@@ -23,7 +23,7 @@
 
 **Database**: PostgreSQL/MySQL, SQLite, ClickHouse
 
-**AI**: herdr (Terminal Multiplexer for AI Coding Agents) + opencode/pi (CLI AI Agents) + Voxtype (Dictation), `AGENTS.md`, `CONTEXT.md`, Skills, MCP servers (chrome-devtools-mcp etc), Tools, Plugins, Sandbox (Sandcastle) etc
+**AI**: herdr (Terminal Multiplexer for AI Coding Agents) + opencode/pi (CLI AI Agents) + Voxtype (Dictation), `AGENTS.md`, `CONTEXT.md`, Skills (grill-with-docs etc), MCP servers (chrome-devtools-mcp etc), Tools, Plugins, Sandbox (Sandcastle) etc
 
 **Code Editors, IDE**: Neovim, [VS Code](https://github.com/sk1t0n/vscode-settings), Android Studio
 
